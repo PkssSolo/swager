@@ -1,0 +1,20 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+publish/
+
+## Secrets & Environment-Specific Config (NEVER commit secrets!)
+appsettings.Development.json
+appsettings.Local.json
+.env
+*.pfx
+*.key
+
+## Logs
+logs/
+*.log

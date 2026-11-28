@@ -1,0 +1,11 @@
+**/.git
+**/.vs
+**/bin
+**/obj
+**/logs
+**/appsettings.Development.json
+**/*.user
+**/*.suo
+Dockerfile
+.dockerignore
+.gitignore
